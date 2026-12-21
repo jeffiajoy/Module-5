@@ -31,6 +31,31 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
-## Sample Output
+```
+class Parent:
+    def display(self):
+        print("This is the parent class")
 
+class Child1(Parent):
+    def show1(self):
+        print("This is Child 1")
+
+class Child2(Parent):
+    def show2(self):
+        print("This is Child 2")
+
+obj1 = Child1()
+obj1.display()
+obj1.show1()
+
+obj2 = Child2()
+obj2.display()
+obj2.show2()
+```
+## Sample Output
+```
+This is the parent class
+This is Child 1
+This is the parent class
+This is Child 2
+```
