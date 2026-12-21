@@ -26,7 +26,29 @@ To write a Python program that uses multilevel inheritance to get and display a 
    - Print all details using class methods.
 
 ## Program
-Add code here
+```
+class Grandparent:
+    def display1(self):
+        print("This is Grandparent class")
+
+class Parent(Grandparent):
+    def display2(self):
+        print("This is Parent class")
+
+class Child(Parent):
+    def display3(self):
+        print("This is Child class")
+
+obj = Child()
+
+obj.display1()
+obj.display2()
+obj.display3()
+```
 
 ## Sample Output
-
+```
+This is Grandparent class
+This is Parent class
+This is Child class
+```
