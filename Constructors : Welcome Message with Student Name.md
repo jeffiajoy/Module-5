@@ -11,9 +11,17 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
+```
+class Welcome:
+    def __init__(self):
+        print("Welcome to Python Programming!")
 
-Add code here
+obj = Welcome()
+```
 
 ## Output
-
+```
+Welcome to Python Programming!
+```
 ## Result
+Thus, the Python program to display a welcome message using a constructor was executed successfully.
