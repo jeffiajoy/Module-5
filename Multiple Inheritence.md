@@ -24,6 +24,28 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
    - Display the results of the three operations.
 
 ## 💻 Program 
-Add code here
-## Output Example
+```
+class Father:
+    def show1(self):
+        print("This is Father class")
 
+class Mother:
+    def show2(self):
+        print("This is Mother class")
+
+class Child(Father, Mother):
+    def show3(self):
+        print("This is Child class")
+
+obj = Child()
+
+obj.show1()
+obj.show2()
+obj.show3()
+```
+## Output Example
+```
+This is Father class
+This is Mother class
+This is Child class
+```
